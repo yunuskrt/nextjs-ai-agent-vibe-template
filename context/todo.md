@@ -8,7 +8,7 @@ This todo file is for developer-side use.
 
 ## Phases
 
-- [ ] **Phase 01 — Setup**: Settle versions, data-layer profile, UI kit, fonts, env vars and project files.
+- [ ] **Phase 01 — Setup**: Settle versions, providers and models, the agent's prompt and first tools, limits, data-layer profile, UI kit, env vars and project files.
 
 ---
 

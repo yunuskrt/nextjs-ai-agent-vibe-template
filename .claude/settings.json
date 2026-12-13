@@ -29,7 +29,8 @@
       "Bash(git log *)",
       "Bash(git branch*)",
       "Bash(git checkout -b *)",
-      "Bash(curl -s http://localhost:3000/*)"
+      "Bash(curl -s http://localhost:3000/*)",
+      "Bash(curl -sN -X POST http://localhost:3000/api/chat *)"
     ]
   },
   "attribution": {

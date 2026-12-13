@@ -7,6 +7,7 @@
    - ❌ Goals missing or incomplete
    - ⚠️ Code quality issues or bugs, against `context/coding-standards.md`
    - 🔒 Client/server boundary: no secret or server-only module reachable from client code; `'use client'` only where needed
+   - 🤖 Agent: tools follow `coding-standards.md` § Agent (descriptions, schemas, errors as results, authorization); model ids only in `config.ts`; limits in `AGENT_LIMITS`; `agent-spec.md` and `evals.md` match the code
    - 🧪 Tests: logic added in this feature has tests
    - 🚫 Scope creep (code beyond the goals)
    - 📝 Deviations: every departure from the spec is recorded under Notes

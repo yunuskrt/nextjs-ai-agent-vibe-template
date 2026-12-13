@@ -73,12 +73,15 @@ Create a new branch for every feature or fix: **feature/[name]** for specs in `c
 - Don't add "nice to have" features
 - Preserve existing patterns in the codebase
 - Before writing Next.js code, read the relevant guide in `node_modules/next/dist/docs/` (see `AGENTS.md`). For other libraries, look up the API with Context7; don't rely on memory for version-specific APIs
+- Provider SDKs (`@google/genai`, `openai`, `@anthropic-ai/sdk`) change often: look up every request field, event and type with Context7 or the SDK's types in `node_modules/` before using it. Never take a model id from memory: check the provider's model list
+- A change to the system prompt, a tool or a limit also updates `context/agent-spec.md`, and `context/evals.md` when behaviour changes, in the same turn
 
 ## Code Review
 
 Review AI-generated code periodically, especially for:
 
 - Security (auth checks, input validation, secrets reaching the client bundle)
+- Agent safety (tool arguments validated and authorized, tool output treated as data, limits in place, no provider error reaching the browser)
 - Performance (unnecessary client components, re-renders, waterfalls, large imports)
 - Logic errors (edge cases, empty and error states)
 - Patterns (matches the existing codebase and `coding-standards.md`?)

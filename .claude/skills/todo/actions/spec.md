@@ -16,7 +16,7 @@ Usage: `/todo spec` (current phase) or `/todo spec <phase-number>`.
 
 ## Deciding one spec or several
 
-Break the phase into concrete deliverables (routes and pages, components, Server Actions or API client methods, `lib/` modules, schemas, env vars, tests). Split into several specs when any of these hold:
+Break the phase into concrete deliverables (routes and pages, components, Server Actions or API client methods, `lib/` modules, agent tools, prompt changes, eval cases, schemas, env vars, tests). Split into several specs when any of these hold:
 
 - Deliverables span layers that are separately buildable and verifiable (e.g. data layer + UI)
 - A later deliverable only makes sense once an earlier one exists

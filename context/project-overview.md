@@ -22,6 +22,11 @@
 
 <!-- Behaviour, inputs, outputs, rules, edge cases. One subsection per feature. -->
 
+## 🤖 Agent
+
+<!-- What the agent does for the user, in two or three lines. The details
+     (provider, prompt, tools, limits, guardrails) live in agent-spec.md. -->
+
 ## 🧭 Routes
 
 <!-- Every page and what it shows, e.g.
@@ -38,7 +43,8 @@
 ## 🔌 Integrations
 
 <!-- External APIs and services, what each is used for, and the env vars it needs.
-     If the app calls a separate backend, the details live in api-contract.md. -->
+     LLM providers are listed in agent-spec.md. If the app calls a separate
+     backend, the details live in api-contract.md. -->
 
 ## 🔐 Auth
 

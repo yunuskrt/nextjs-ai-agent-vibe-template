@@ -15,6 +15,8 @@ Review the codebase for cleanup tasks:
 7. Check that context files match the project: versions in `coding-standards.md` § Stack, commands in `CLAUDE.md` and `README.md`, the files listed in `context/README.md`, endpoints in `api-contract.md` (if it exists)
 8. Check that every env var the code reads is documented in `.env.example`, and every documented one is still read. If something is missing, tell me
 9. Find `@ts-ignore`, `@ts-expect-error` and `eslint-disable` comments that might be stale
+10. Check the agent against `context/agent-spec.md`: every tool in `src/lib/agent/tools/index.ts` has a row and an eval case, `SYSTEM_PROMPT_VERSION` matches the last prompt row, the limits match `AGENT_LIMITS`, and no model id appears outside `src/lib/agent/config.ts`
+11. Find provider SDK imports outside `src/lib/agent/providers/`
 
 **Mode: $ARGUMENTS**
 
