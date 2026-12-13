@@ -1,0 +1,5 @@
+@import 'tailwindcss';
+
+/* Project tokens go in @theme (Tailwind v4 has no config file). */
+@theme {
+}
